@@ -5,6 +5,14 @@
   "types": "./types/index.d.ts",
   "description": "Share, preview, back up, and safely import DSH plugin configurations. Sensitive fields are redacted by default.",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luoyunxi2026/dsh-config-share.git"
+  },
+  "homepage": "https://github.com/luoyunxi2026/dsh-config-share#readme",
+  "bugs": {
+    "url": "https://github.com/luoyunxi2026/dsh-config-share/issues"
+  },
   "keywords": [
     "dsh",
     "dsh-plugin",
