@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plugin config sharing",
+    "description": "Export selected plugin configurations as a JSON share file from the Plugins page, then import and preview matches in the same interface with an automatic pre-import backup. Sensitive fields are redacted by default; if redaction is disabled or a secret is not recognized, the export may contain real sensitive values. Share only with people you trust.",
+    "detail": "docs/DETAIL.md"
+  }
+}

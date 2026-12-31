@@ -1,0 +1,3 @@
+- insert:
+    - id: config-share
+      name: dsh-config-share

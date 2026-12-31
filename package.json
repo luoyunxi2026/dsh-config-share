@@ -1,0 +1,59 @@
+{
+  "name": "dsh-config-share",
+  "version": "0.1.0",
+  "type": "module",
+  "types": "./types/index.d.ts",
+  "description": "Share, preview, back up, and safely import DSH plugin configurations. Sensitive fields are redacted by default.",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "config-share",
+    "configuration-export",
+    "configuration-import",
+    "backup"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "scripts": {
+    "test": "node test/host.test.mjs && node test/client.test.mjs",
+    "test:unit": "node test/host.test.mjs && node test/client.test.mjs",
+    "test:e2e": "node test/e2e.test.mjs",
+    "test:all": "node test/host.test.mjs && node test/client.test.mjs && node test/e2e.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json",
+    "./types": "./types/index.d.ts"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "types",
+    "examples",
+    "docs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}
